@@ -1,0 +1,69 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Phillip Onoruoiza Aliyu | Network Engineer</title>
+<meta name="claude:search" content="Portfolio website for Phillip Onoruoiza Aliyu, a CCNA-certified network engineer, with pages for profile, skills, projects, volunteering and contact, a rotating 3D network graphic and tilting cards.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Sans+Condensed:wght@700&display=swap">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#f2f6f9;--card:#fff;--ink:#0b2a45;--mute:#4a5866;--ac:#0f6f66;color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#071a2b;--card:#0f2942;--ink:#eaf3f8;--mute:#a9bccb;--ac:#4fd1c0;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#071a2b;--card:#0f2942;--ink:#eaf3f8;--mute:#a9bccb;--ac:#4fd1c0;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 'IBM Plex Sans',sans-serif}
+h1,h2,h3{font-family:'IBM Plex Sans Condensed',sans-serif;line-height:1.15;margin:0 0 12px}h1{font-size:clamp(38px,7vw,68px)}h2{font-size:36px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;display:flex;flex-wrap:wrap;gap:4px;justify-content:center;padding:10px;background:var(--bg);border-bottom:1px solid #8884}
+nav a{color:var(--ink);text-decoration:none;padding:8px 12px;border-bottom:3px solid transparent;transition:.25s}
+nav a:hover,nav a[aria-current]{border-color:var(--ac);color:var(--ac)}
+main{max-width:1040px;margin:auto;padding:40px 20px}
+section{display:none}section.on{display:block;animation:in .6s ease}
+@keyframes in{from{opacity:0;transform:perspective(900px) rotateX(-8deg) translateY(24px)}}
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;align-items:center}
+canvas{width:100%;aspect-ratio:1;max-width:440px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;margin-top:20px}
+.card{background:var(--card);border-radius:14px;padding:22px;border-top:4px solid var(--ac);transform-style:preserve-3d;transition:transform .15s,box-shadow .25s}
+.card:hover{box-shadow:0 20px 40px #0004}.card h3{transform:translateZ(30px)}
+p,li{color:var(--mute)}
+.btn,button{display:inline-block;background:var(--ac);color:var(--bg);border:0;border-radius:8px;padding:12px 20px;font:600 15px 'IBM Plex Sans',sans-serif;text-decoration:none;cursor:pointer;margin:6px 6px 0 0;transition:transform .2s}
+.btn:hover,button:hover{transform:translateY(-3px)}
+input,textarea{width:100%;margin:6px 0;padding:12px;border-radius:8px;border:1px solid #8886;background:var(--card);color:var(--ink);font:inherit}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<nav aria-label="Pages"><a href="#home">Home</a><a href="#about">About me</a><a href="#skills">Skills</a><a href="#projects">My projects</a><a href="#volunteering">Volunteering</a><a href="#contact">Contact</a></nav>
+<main>
+<section id="home"><div class="hero"><div><h1>Phillip Onoruoiza Aliyu</h1><p>CCNA-certified network engineer. I configure, secure and troubleshoot Cisco routed and switched networks to keep people connected.</p><a class="btn" href="#projects">See my projects</a><a class="btn" href="#contact">Contact me</a></div><canvas id="net" width="600" height="600" role="img" aria-label="Rotating 3D network of connected nodes. Drag to spin."></canvas></div></section>
+<section id="about"><h2>About me</h2><p>I focus on keeping users connected, securing network access and documenting work so faults are resolved faster.</p><div class="grid">
+<div class="card"><h3>Network Engineer</h3><p>[Company name], [City]<br>[Month Year] to present</p><ul><li>Configure and maintain Cisco routers and switches</li><li>Troubleshoot LAN and WAN faults</li><li>Maintain diagrams, IP plans and backups</li></ul></div>
+<div class="card"><h3>IT Support / Network Intern</h3><p>[Company name], [City]<br>[Dates]</p><ul><li>Resolved connectivity and device issues</li><li>Installed cabling, access points and switches</li></ul></div>
+<div class="card"><h3>Education and certification</h3><p>Cisco Certified Network Associate (CCNA), [Month Year]<br><br>[Degree or diploma]<br>[Institution], [Year]</p></div></div></section>
+<section id="skills"><h2>Skills</h2><div class="grid">
+<div class="card"><h3>Routing</h3><p>OSPF, static routing, inter-VLAN routing</p></div><div class="card"><h3>Switching</h3><p>VLANs, trunking, STP, EtherChannel</p></div>
+<div class="card"><h3>Services and security</h3><p>DHCP, DNS, NAT, ACLs, SSH, port security</p></div><div class="card"><h3>Tools</h3><p>Cisco IOS, Packet Tracer, Wireshark, PuTTY</p></div>
+<div class="card"><h3>Working style</h3><p>Fault isolation, clear documentation, teamwork, user support</p></div></div></section>
+<section id="projects"><h2>My projects</h2><div class="grid">
+<div class="card"><h3>Multi-branch network design</h3><p>Addressing plan with VLSM, VLANs and OSPF routing in Cisco Packet Tracer, with device access secured by SSH and ACLs.</p></div>
+<div class="card"><h3>[Project two title]</h3><p>[The problem, what you configured and the result.]</p></div>
+<div class="card"><h3>[Project three title]</h3><p>[The problem, what you configured and the result.]</p></div></div></section>
+<section id="volunteering"><h2>Volunteering</h2><p>Giving my time and technical skills to the community.</p><div class="grid">
+<div class="card"><h3>[Your role]</h3><p>[Organisation], [Dates]<br>[What you did and who benefited.]</p></div>
+<div class="card"><h3>[Your role]</h3><p>[Organisation], [Dates]<br>[What you did and who benefited.]</p></div></div></section>
+<section id="contact"><h2>Contact</h2><p>Email: [Email address]<br>Phone: [Phone number]<br>LinkedIn: [LinkedIn URL]<br>Location: [City, State], Nigeria</p>
+<form id="f" style="max-width:520px"><label>Your name<input id="n" required></label><label>Message<textarea id="m" rows="5" required></textarea></label><button>Copy message</button><p id="s" role="status"></p></form></section>
+</main>
+<script>
+const links=[...document.querySelectorAll('nav a')];
+function route(){const id=document.getElementById(location.hash.slice(1))?.tagName==='SECTION'?location.hash.slice(1):'home';
+document.querySelectorAll('section').forEach(s=>s.classList.toggle('on',s.id===id));
+links.forEach(a=>a.hash==='#'+id?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));scrollTo(0,0)}
+addEventListener('hashchange',route);route();
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!still)document.querySelectorAll('.card').forEach(c=>{c.onpointermove=e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(700px) rotateX(${-y*12}deg) rotateY(${x*12}deg)`};c.onpointerleave=()=>c.style.transform=''});
+const cv=document.getElementById('net'),g=cv.getContext('2d'),P=Array.from({length:42},(_,i)=>{const y=1-2*(i+.5)/42,r=Math.sqrt(1-y*y),a=i*2.4;return[r*Math.cos(a),y,r*Math.sin(a)]});
+let t=0,last=null;cv.style.touchAction='pan-y';
+cv.onpointerdown=e=>last=e.clientX;onpointerup=onpointercancel=()=>last=null;
+cv.onpointermove=e=>{if(last!==null){t+=(e.clientX-last)/120;last=e.clientX;if(still)draw()}};
+function draw(){g.clearRect(0,0,600,600);g.strokeStyle=g.fillStyle=getComputedStyle(document.body).getPropertyValue('--ac');
+const q=P.map(([x,y,z])=>{const X=x*Math.cos(t)+z*Math.sin(t),Z=z*Math.cos(t)-x*Math.sin(t),k=3/(3.6-Z);return[300+X*240*k,300+y*240*k,k]});
+P.forEach((a,i)=>P.forEach((b,j)=>{if(j>i&&Math.hypot(a[0]-b[0],a[1]-b[1],a[2]-b[2])<.65){g.globalAlpha=.35;g.beginPath();g.moveTo(q[i][0],q[i][1]);g.lineTo(q[j][0],q[j][1]);g.stroke()}}));
+q.forEach(([x,y,k])=>{g.globalAlpha=Math.min(1,k*.8);g.beginPath();g.arc(x,y,5*k,0,7);g.fill()})}
+(function loop(){draw();if(!still){if(last===null)t+=.004;requestAnimationFrame(loop)}})();
+document.getElementById('f').onsubmit=async e=>{e.preventDefault();const s=document.getElementById('s'),v=document.getElementById('m').value+'\n\nFrom: '+document.getElementById('n').value;
+try{await navigator.clipboard.writeText(v);s.textContent='Copied. Paste it into an email to me.'}catch{s.textContent='Copying was blocked. Please select your message and copy it.'}};
+</script></body></html>
